@@ -1,13 +1,13 @@
 ---
 title: Support
-head_title: Orbital Frontier — Support
+head_title: Orbital Industry — Support
 nav_title: Support
 order: 3
 summary: How to get help and contact us.
 permalink: /orbital-frontier/support/
 ---
 
-Need help with **Orbital Frontier**? We're happy to help.
+Need help with **Orbital Industry**? We're happy to help.
 
 ## Contact us
 

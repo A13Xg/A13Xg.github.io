@@ -1,6 +1,6 @@
 ---
 layout: app
-title: Orbital Frontier
+title: Orbital Industry
 description: An idle space-industry tycoon game for iPhone and iPad.
 permalink: /orbital-frontier/
 icon: /orbital-frontier/icon.png

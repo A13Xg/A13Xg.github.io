@@ -1,6 +1,6 @@
 ---
 title: Terms of Use
-head_title: Orbital Frontier — Terms of Use
+head_title: Orbital Industry — Terms of Use
 nav_title: Terms
 order: 2
 summary: The rules for using the app and its optional rewarded ads.
@@ -9,7 +9,7 @@ permalink: /orbital-frontier/terms/
 
 **Effective date:** November 27, 2026
 
-These Terms of Use ("Terms") govern your use of the **Orbital Frontier** game (the "App") published by **A13Xg Industries** ("we", "us"). By downloading or using the App, you agree to these Terms.
+These Terms of Use ("Terms") govern your use of the **Orbital Industry** game (the "App") published by **A13Xg Industries** ("we", "us"). By downloading or using the App, you agree to these Terms.
 
 ## License
 

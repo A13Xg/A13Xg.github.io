@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-head_title: Orbital Frontier — Privacy Policy
+head_title: Orbital Industry — Privacy Policy
 nav_title: Privacy
 order: 1
 summary: What the app collects, how optional rewarded ads work, and your choices.
@@ -9,7 +9,7 @@ permalink: /orbital-frontier/privacy/
 
 **Effective date:** November 27, 2026
 
-This Privacy Policy explains how **A13Xg Industries** ("we", "us") handles information in the **Orbital Frontier** mobile game (the "App") for iPhone and iPad.
+This Privacy Policy explains how **A13Xg Industries** ("we", "us") handles information in the **Orbital Industry** mobile game (the "App") for iPhone and iPad.
 
 ## Summary
 
