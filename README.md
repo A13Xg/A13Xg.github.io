@@ -9,6 +9,7 @@ Central home for public app documentation from **A13Xg Industries**: privacy pol
 | App | Privacy | Terms | Support |
 |---|---|---|---|
 | Magnet Swarm | [privacy](https://a13xg.github.io/magnet-swarm/privacy/) | [terms](https://a13xg.github.io/magnet-swarm/terms/) | [support](https://a13xg.github.io/magnet-swarm/support/) |
+| Orbital Frontier | [privacy](https://a13xg.github.io/orbital-frontier/privacy/) | [terms](https://a13xg.github.io/orbital-frontier/terms/) | [support](https://a13xg.github.io/orbital-frontier/support/) |
 
 ## Site structure
 
