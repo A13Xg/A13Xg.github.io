@@ -10,6 +10,10 @@ Central home for public app documentation from **A13Xg Industries**: privacy pol
 |---|---|---|---|
 | Magnet Swarm | [privacy](https://a13xg.github.io/magnet-swarm/privacy/) | [terms](https://a13xg.github.io/magnet-swarm/terms/) | [support](https://a13xg.github.io/magnet-swarm/support/) |
 | Orbital Industry | [privacy](https://a13xg.github.io/orbital-frontier/privacy/) | [terms](https://a13xg.github.io/orbital-frontier/terms/) | [support](https://a13xg.github.io/orbital-frontier/support/) |
+| Trimworks | [privacy](https://a13xg.github.io/trimworks/privacy/) | [terms](https://a13xg.github.io/trimworks/terms/) | [support](https://a13xg.github.io/trimworks/support/) |
+| Craft & Conquer | [privacy](https://a13xg.github.io/craft-conquer/privacy/) | [terms](https://a13xg.github.io/craft-conquer/terms/) | [support](https://a13xg.github.io/craft-conquer/support/) |
+| Abyssal Vault | [privacy](https://a13xg.github.io/abyssal-vault/privacy/) | [terms](https://a13xg.github.io/abyssal-vault/terms/) | [support](https://a13xg.github.io/abyssal-vault/support/) |
+| NetRunner | [privacy](https://a13xg.github.io/netrunner/privacy/) | [terms](https://a13xg.github.io/netrunner/terms/) | [support](https://a13xg.github.io/netrunner/support/) |
 
 ## Site structure
 

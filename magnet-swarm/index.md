@@ -6,7 +6,7 @@ permalink: /magnet-swarm/
 icon: /magnet-swarm/icon.png
 accent: "#0e7490"
 accent_dark: "#67e8f9"
-platforms: iPhone · iPad
+platforms: iOS
 status: active
 ---
 

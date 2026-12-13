@@ -44,7 +44,7 @@ Buying **Remove Ads** stops banner and interstitial ads. Optional rewarded ads r
 
 ## In-App Purchases
 
-In-App Purchases (such as Aether Shard packs and Remove Ads) are processed by Apple through the App Store. Apple handles your payment information under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). We receive only a confirmation that a purchase occurred, so the App can unlock the item. We do not receive your name, Apple ID, or payment details.
+In-App Purchases (such as in-game currency packs and Remove Ads) are processed by Apple through the App Store. Apple handles your payment information under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). We receive only a confirmation that a purchase occurred, so the App can unlock the item. We do not receive your name, Apple ID, or payment details.
 
 ## Children's privacy
 

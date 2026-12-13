@@ -15,10 +15,10 @@ layout: base
       <span class="card-body">
         <strong>{{ s.title | escape }}</strong>
         {%- if s.description %}<span class="card-desc">{{ s.description }}</span>{% endif %}
-        {%- if s.platforms or s.status == "active" %}
+        {%- if s.platforms or s.status %}
         <span class="chips">
-          {%- if s.platforms %}<span class="chip chip-platform">{{ s.platforms }}</span>{% endif %}
-          {%- if s.status == "active" %}<span class="chip chip-active">Active</span>{% endif %}
+          {%- if s.platforms %}<span class="chip chip-platform"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg>{{ s.platforms }}</span>{% endif %}
+          {%- if s.status == "active" %}<span class="chip chip-active">Active</span>{% elsif s.status == "testing" %}<span class="chip chip-testing">In-Testing</span>{% endif %}
         </span>
         {%- endif %}
       </span>

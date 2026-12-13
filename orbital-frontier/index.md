@@ -6,7 +6,7 @@ permalink: /orbital-frontier/
 icon: /orbital-frontier/icon.png
 accent: "#c2410c"
 accent_dark: "#ff8a3d"
-platforms: iPhone · iPad
+platforms: iOS
 status: active
 ---
 

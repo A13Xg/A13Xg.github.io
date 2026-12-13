@@ -6,8 +6,8 @@ permalink: /trimworks/
 icon: /trimworks/icon.png
 accent: "#4d7c0f"
 accent_dark: "#bef264"
-platforms: iPhone · iPad
-status: active
+platforms: iOS
+status: testing
 ---
 
 Cut the grass, transform the yard, and race bots in Versus for trophies. A one-handed lawn-mowing game for iPhone and iPad.

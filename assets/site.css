@@ -14,6 +14,8 @@
   --header-bg: rgba(247, 248, 250, 0.72);
   --chip-platform: #1d4ed8;
   --chip-active: #166534;
+  --chip-testing: #854d0e;
+  --chip-testing-bg: #eab308;
   --radius: 14px;
   color-scheme: light;
 }
@@ -33,6 +35,8 @@
     --header-bg: rgba(11, 13, 18, 0.72);
     --chip-platform: #93c5fd;
     --chip-active: #4ade80;
+    --chip-testing: #fde047;
+    --chip-testing-bg: #eab308;
     color-scheme: dark;
   }
 }
@@ -120,8 +124,10 @@ h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 1.5rem + 2.2vw, 2.75rem); font-
 .card-desc { color: var(--muted); font-size: 0.925rem; line-height: 1.5; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-self: start; margin-top: 0.35rem; }
 .chip { padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 500; }
-.chip-platform { color: var(--chip-platform); background: color-mix(in srgb, var(--chip-platform) 12%, transparent); }
+.chip-platform { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--chip-platform); background: color-mix(in srgb, var(--chip-platform) 12%, transparent); }
 .chip-active { color: var(--chip-active); background: color-mix(in srgb, var(--chip-active) 14%, transparent); }
+.chip-testing { color: var(--chip-testing); background: color-mix(in srgb, var(--chip-testing-bg) 20%, transparent); }
+.chip-icon { width: 0.8rem; height: 0.8rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .arrow { color: var(--muted); font-size: 1.1rem; transition: transform 0.2s ease, color 0.2s ease; }
 .card:hover .arrow { color: var(--card-accent); transform: translateX(3px); }
 

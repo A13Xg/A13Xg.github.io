@@ -17,11 +17,11 @@ The App is licensed to you, not sold, under the [Apple Licensed Application End 
 
 ## In-App Purchases and virtual items
 
-- **Aether Shards** are a virtual in-game currency. They have no real-world monetary value, cannot be exchanged for cash, and cannot be transferred between accounts or devices except as supported by the App.
+- **In-game currency** is virtual in-game currency. They have no real-world monetary value, cannot be exchanged for cash, and cannot be transferred between accounts or devices except as supported by the App.
 - **Remove Ads** is a one-time, non-consumable purchase. You can restore it on your devices through the App's restore option.
-- Consumable purchases (Shard packs) are used up in the game and cannot be restored once spent.
+- Consumable purchases (currency packs) are used up in the game and cannot be restored once spent.
 - All purchases are processed by Apple. Refund requests are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
-- Game progress, including shards, is stored on your device. Deleting the App may permanently remove unspent shards and progress.
+- Game progress, including in-game currency, is stored on your device. Deleting the App may permanently remove unspent in-game currency and progress.
 
 ## Advertising
 
