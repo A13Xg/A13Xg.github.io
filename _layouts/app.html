@@ -10,6 +10,7 @@ layout: base
     <div class="lede">{{ content }}</div>
   </div>
 </section>
+{%- if section_docs.size > 0 %}
 <h2 class="section-label">Documents</h2>
 <ul class="cards cards-compact">
   {%- for doc in section_docs %}
@@ -24,3 +25,4 @@ layout: base
   </li>
   {%- endfor %}
 </ul>
+{%- endif %}

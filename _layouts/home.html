@@ -13,9 +13,14 @@ layout: base
     <a class="card" href="{{ s.url }}"{% if s.accent %} style="--card-accent: {{ s.accent }}; --card-accent-dark: {{ s.accent_dark | default: s.accent }}"{% endif %}>
       {% include mark.html icon=s.icon title=s.title size="lg" %}
       <span class="card-body">
-        <strong>{{ s.title }}</strong>
+        <strong>{{ s.title | escape }}</strong>
         {%- if s.description %}<span class="card-desc">{{ s.description }}</span>{% endif %}
-        {%- if s.platforms %}<span class="chip">{{ s.platforms }}</span>{% endif %}
+        {%- if s.platforms or s.status == "active" %}
+        <span class="chips">
+          {%- if s.platforms %}<span class="chip chip-platform">{{ s.platforms }}</span>{% endif %}
+          {%- if s.status == "active" %}<span class="chip chip-active">Active</span>{% endif %}
+        </span>
+        {%- endif %}
       </span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>

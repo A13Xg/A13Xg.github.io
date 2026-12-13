@@ -8,6 +8,8 @@ icon: /{{APP_SLUG}}/icon.png
 accent: "#4f46e5"
 accent_dark: "#a5b4fc"
 platforms: iPhone · iPad
+# status: active shows an "Active" chip on the home menu.
+status: active
 ---
 
 {{SHORT_INTRO}}

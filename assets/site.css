@@ -12,6 +12,8 @@
   --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px rgba(16, 24, 40, 0.06);
   --shadow-hover: 0 2px 4px rgba(16, 24, 40, 0.06), 0 12px 32px rgba(16, 24, 40, 0.10);
   --header-bg: rgba(247, 248, 250, 0.72);
+  --chip-platform: #1d4ed8;
+  --chip-active: #166534;
   --radius: 14px;
   color-scheme: light;
 }
@@ -29,6 +31,8 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
     --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.35), 0 12px 32px rgba(0, 0, 0, 0.4);
     --header-bg: rgba(11, 13, 18, 0.72);
+    --chip-platform: #93c5fd;
+    --chip-active: #4ade80;
     color-scheme: dark;
   }
 }
@@ -110,11 +114,14 @@ h1 { margin: 0 0 0.75rem; font-size: clamp(2rem, 1.5rem + 2.2vw, 2.75rem); font-
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 @media (prefers-color-scheme: dark) { .card[style] { --card-accent: var(--card-accent-dark); } }
-.card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: color-mix(in srgb, var(--card-accent) 45%, var(--line)); }
+.card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-hover), 0 0 0 0.5px color-mix(in srgb, var(--card-accent) 45%, var(--line)); border-color: color-mix(in srgb, var(--card-accent) 45%, var(--line)); }
 .card-body { display: grid; gap: 0.2rem; flex: 1; min-width: 0; }
 .card-body strong { font-weight: 600; font-size: 1.05rem; letter-spacing: -0.01em; }
 .card-desc { color: var(--muted); font-size: 0.925rem; line-height: 1.5; }
-.chip { justify-self: start; margin-top: 0.35rem; padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 500; color: var(--card-accent); background: color-mix(in srgb, var(--card-accent) 12%, transparent); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-self: start; margin-top: 0.35rem; }
+.chip { padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 500; }
+.chip-platform { color: var(--chip-platform); background: color-mix(in srgb, var(--chip-platform) 12%, transparent); }
+.chip-active { color: var(--chip-active); background: color-mix(in srgb, var(--chip-active) 14%, transparent); }
 .arrow { color: var(--muted); font-size: 1.1rem; transition: transform 0.2s ease, color 0.2s ease; }
 .card:hover .arrow { color: var(--card-accent); transform: translateX(3px); }
 
