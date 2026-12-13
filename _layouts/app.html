@@ -4,11 +4,9 @@ layout: base
 {%- include section.html %}
 <section class="hero hero-app">
   {% include mark.html icon=page.icon title=page.title size="xl" %}
-  <div>
-    {%- if page.platforms %}<p class="eyebrow">{{ page.platforms }}</p>{% endif %}
-    <h1>{{ page.title }}</h1>
-    <div class="lede">{{ content }}</div>
-  </div>
+  <h1>{{ page.title }}</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <div class="lede">{{ content }}</div>
 </section>
 {%- if section_docs.size > 0 %}
 <h2 class="section-label">Documents</h2>
